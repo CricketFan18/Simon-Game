@@ -5,8 +5,9 @@ body {
 
 #level-title {
   font-family: 'Press Start 2P', cursive;
-  font-size: 3rem;
   margin:  5%;
+  margin-top: 20px;
+  margin-bottom: 25px;
   color: #FEF2BF;
 }
 
@@ -15,6 +16,30 @@ body {
   width: 50%;
   margin: auto;
 
+}
+
+#rules{
+  font-family: 'Press Start 2P', cursive;
+}
+
+a{
+  color: #FEF2BF;  
+}
+
+#start{
+  font-family: 'Press Start 2P', cursive;
+  font-weight: bolder;
+  width: 100px;
+  height: 35px;
+  background-color: #068DA9;
+}
+
+#score{
+  display: flex;
+  justify-content: space-around;
+  color: #FEF2BF;
+  font-family: 'Press Start 2P', cursive;;
+  
 }
 
 .btn {
@@ -51,3 +76,5 @@ body {
   box-shadow: 0 0 20px white;
   background-color: grey;
 }
+
+
